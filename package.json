@@ -1,34 +1,39 @@
 {
-  "name": "swarm",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "mastra dev",
-    "build": "mastra build",
-    "start": "mastra start"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
-  "engines": {
-    "node": ">=22.13.0"
-  },
-  "dependencies": {
-    "@mastra/core": "^1.28.0",
-    "@mastra/duckdb": "^1.2.0",
-    "@mastra/evals": "^1.2.1",
-    "@mastra/libsql": "^1.9.0",
-    "@mastra/loggers": "^1.1.1",
-    "@mastra/memory": "^1.17.1",
-    "@mastra/observability": "^1.10.0",
-    "zod": "^4.3.6"
-  },
-  "devDependencies": {
-    "@types/node": "^25.6.0",
-    "mastra": "^1.6.3",
-    "typescript": "^6.0.3"
-  }
+	"name": "swarm",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"dev": "mastra dev",
+		"build": "mastra build",
+		"start": "mastra start"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"engines": {
+		"node": ">=22.13.0"
+	},
+	"dependencies": {
+		"@ai-hero/sandcastle": "^0.5.10",
+		"@chat-adapter/github": "^4.27.0",
+		"@mastra/agent-browser": "^0.2.1",
+		"@mastra/core": "^1.28.0",
+		"@mastra/duckdb": "^1.2.0",
+		"@mastra/evals": "^1.2.1",
+		"@mastra/libsql": "^1.9.0",
+		"@mastra/loggers": "^1.1.1",
+		"@mastra/memory": "^1.17.1",
+		"@mastra/observability": "^1.10.0",
+		"@openrouter/ai-sdk-provider": "^2.9.0",
+		"zod": "^4.3.6"
+	},
+	"devDependencies": {
+		"@types/node": "^25.6.0",
+		"mastra": "^1.6.3",
+		"typescript": "^6.0.3"
+	},
+	"packageManager": "pnpm@10.18.3"
 }
